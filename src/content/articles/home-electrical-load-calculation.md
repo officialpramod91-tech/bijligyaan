@@ -1,6 +1,6 @@
 ---
 title: "Home Electrical Load Calculation: 1 kW & 2 kW Meter Load Capacity (2026)"
-description:"Ghar ka electrical load calculation formula, 1 kW aur 2 kW meter load capacity chart, 1BHK/2BHK/3BHK wire size, MCB rating aur sanctioned load penalty guide."
+description: "Ghar ka electrical load calculation formula, 1 kW aur 2 kW meter load capacity chart, 1BHK/2BHK/3BHK wire size, MCB rating aur sanctioned load penalty guide."
 pubDate: 2026-10-06
 update: 2026-12-01
 author: "Er. Pramod Kumar"
