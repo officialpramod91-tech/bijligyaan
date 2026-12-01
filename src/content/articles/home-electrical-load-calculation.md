@@ -133,12 +133,12 @@ Ek baar jab aap apne ghar ka total running load nikal lete hain, tab agla kadam 
 
 Naya meter apply karte waqt ya load badhwate waqt samjhein ki har sanctioned load limit par ek saath kaun-kaun se appliances safe chal sakte hain:
 
-| Sanctioned Meter Load | Max Wattage & Current (220V) | Ek Saath Kya-Kya Chal Sakta Hai? | Kya Nahi Chalana Chahiye? |
-| :--- | :--- | :--- | :--- |
-| **1 kW Meter Load Capacity** | **1000W** (~4.5A) | 3–4 LED lights, 2 ceiling fans, 1 LED TV, 1 single-door fridge aur mobile charger. | 1.5 Ton AC, 2000W Geyser ya Induction cooktop (overload/MDI penalty hogi). |
-| **2 kW Meter Load Capacity** | **2000W** (~9.1A) | 1 Ton Inverter AC (ya 1 Geyser) + 1 Fridge + 3 fans + LED lights/TV. | Ek hi waqt me AC aur Geyser/Induction dono ek saath chalana. |
-| **3 kW Meter Load Capacity** | **3000W** (~13.6A) | 1.5 Ton Inverter AC + 1 Fridge + 4 fans + TV/Lights + Washing Machine. | AC ke saath 2000W Geyser aur Induction ek hi minute me chalana. |
-| **5 kW Meter Load Capacity** | **5000W** (~22.7A) | 2 Inverter ACs (1.5 Ton) + Fridge + Geyser + Kitchen appliances aur poora ghar. | Single-phase ki jagah 3-Phase connection lena zyada surakshit rehta hai. |
+| Meter Load | Safe Running Appliances (Ek Saath) | Avoid / Limit |
+| :--- | :--- | :--- |
+| **1 kW** (1000W / ~4.5A) | 3–4 LED lights, 2 fans, 1 TV, 1 single-door fridge | AC, Geyser, Induction (MDI penalty) |
+| **2 kW** (2000W / ~9.1A) | 1 Ton Inverter AC *(ya Geyser)* + Fridge + 3 fans + lights | AC aur Geyser/Induction ek saath |
+| **3 kW** (3000W / ~13.6A) | 1.5 Ton AC + Fridge + 4 fans + TV/lights + Washing Machine | AC + Geyser + Induction ek saath |
+| **5 kW** (5000W / ~22.7A) | 2 Inverter ACs + Fridge + Geyser + Kitchen load | 3-Phase connection lena best hai |
 
 > - 👉 [5 Star AC vs 3 Star AC vs Inverter AC: Bijli Bill Comparison →](/articles/5-star-vs-3-star-vs-inverter-ac-bijli-bill-comparison/)
 
