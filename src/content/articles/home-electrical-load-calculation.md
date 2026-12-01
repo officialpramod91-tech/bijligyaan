@@ -1,14 +1,15 @@
 ---
-title: "Home Electrical Load Calculation: Ghar Ke Liye Kitna Load Chahiye? (Simple Guide 2026)"
-description: "Ghar ka electrical load kaise calculate karein? 1BHK, 2BHK aur 3BHK ke liye wire size, MCB rating, sanctioned load penalty aur simple step-by-step formula."
+title: "Home Electrical Load Calculation: 1 kW & 2 kW Meter Load Capacity (2026)"
+description:"Ghar ka electrical load calculation formula, 1 kW aur 2 kW meter load capacity chart, 1BHK/2BHK/3BHK wire size, MCB rating aur sanctioned load penalty guide."
 pubDate: 2026-10-06
+update: 2026-11-01
 author: "Er. Pramod Kumar"
 category: "home-electrical-guide"
 readTime: "8 min read"
 fieldVerified: true
-tags: ["electrical load calculation", "sanctioned load", "house wiring", "mcb selection", "wire size"]
+tags: ["electrical load calculation", "1 kw meter load capacity", "2 kw meter load capacity", "sanctioned load", "mcb selection", "wire size"]
 image: "/images/load-guide.jpg"
-imageAlt: "Ghar ka electrical load calculation chart aur MCB wiring guide Er Pramod Kumar"
+imageAlt: "Home electrical load calculation 1 kW aur 2 kW meter load capacity chart Er Pramod Kumar"
 ---
 
 Naya ghar banwate waqt ya naya meter connection lete waqt sabse pehla aur zaroori sawal yahi hota hai: **"Ghar ke liye aakhir kitna electrical load chahiye?"**
@@ -90,6 +91,12 @@ Agar aapko apne ghar ka exact current (Ampere) nikalna hai taaki sahi MCB aur wi
 > **⚡ Simple Electrician Formula:**  
 > **Current (Ampere) = Running Wattage ÷ 220 Volts**  
 > *(Safety Margin: Calculation me hamesha 20% se 25% extra safety add karein taaki appliance start hote hi MCB trip na kare.)*
+> **⚡ Simple Electrician Formula:**  
+> **Current (Ampere) = Running Wattage ÷ 220 Volts**  
+> *(Safety Margin: Calculation me hamesha 20% se 25% extra safety add karein taaki appliance start hote hi MCB trip na kare.)*  
+>  
+> **🔧 Electrician's Technical Note (Power Factor & IS 732 Rule):** Upar diya gaya **Watt ÷ 220V** formula LED lights, geyser aur iron jaise resistive loads ke liye seedha kaam karta hai. Lekin **AC, water motor pump aur refrigerator** jaise inductive loads mein **Power Factor (~0.85)** ke kaaran actual current (**Current = Watt ÷ (220 × 0.85)**) thoda zyada khinchta hai—isi wajah se **IS 732** ke mutabiq calculation mein hamesha **25% safety margin** jodna zaroori hota hai.
+> 🧮 **Apne Ghar Ka Exact Load Turant Check Karein:** Agar manually Watt aur Ampere jodne me confusion hai, toh hamare free **[Home Electrical Load & MCB Calculator](/calculator/)** me apne appliances select karke 10 second me sahi kW load aur breaker rating nikal lein.
 
 ### Example (Real Practical Calculation):
 Maan lijiye aapke ghar me peak time par ek sath ye chal raha hai:
@@ -121,6 +128,18 @@ Ek baar jab aap apne ghar ka total running load nikal lete hain, tab agla kadam 
 
 > 📌 **Heavy Appliances Wiring & Safety Guides:**  
 > - 👉 [Geyser Lagane Se Pehle Kya Dhyan Rakhe? (Wire Size, MCB & RCCB) →](/articles/geyser-lagane-se-pehle-kya-dhyan-rakhe/)  
+
+## 1 kW, 2 kW, 3 kW Aur 5 kW Meter Load Capacity: Kya-Kya Chal Sakta Hai?
+
+Naya meter apply karte waqt ya load badhwate waqt samjhein ki har sanctioned load limit par ek saath kaun-kaun se appliances safe chal sakte hain:
+
+| Sanctioned Meter Load | Max Wattage & Current (220V) | Ek Saath Kya-Kya Chal Sakta Hai? | Kya Nahi Chalana Chahiye? |
+| :--- | :--- | :--- | :--- |
+| **1 kW Meter Load Capacity** | **1000W** (~4.5A) | 3–4 LED lights, 2 ceiling fans, 1 LED TV, 1 single-door fridge aur mobile charger. | 1.5 Ton AC, 2000W Geyser ya Induction cooktop (overload/MDI penalty hogi). |
+| **2 kW Meter Load Capacity** | **2000W** (~9.1A) | 1 Ton Inverter AC (ya 1 Geyser) + 1 Fridge + 3 fans + LED lights/TV. | Ek hi waqt me AC aur Geyser/Induction dono ek saath chalana. |
+| **3 kW Meter Load Capacity** | **3000W** (~13.6A) | 1.5 Ton Inverter AC + 1 Fridge + 4 fans + TV/Lights + Washing Machine. | AC ke saath 2000W Geyser aur Induction ek hi minute me chalana. |
+| **5 kW Meter Load Capacity** | **5000W** (~22.7A) | 2 Inverter ACs (1.5 Ton) + Fridge + Geyser + Kitchen appliances aur poora ghar. | Single-phase ki jagah 3-Phase connection lena zyada surakshit rehta hai. |
+
 > - 👉 [5 Star AC vs 3 Star AC vs Inverter AC: Bijli Bill Comparison →](/articles/5-star-vs-3-star-vs-inverter-ac-bijli-bill-comparison/)
 
 ---
@@ -195,7 +214,72 @@ Haan. Zyadatar states me sanctioned load ke hisaab se fixed charges (monthly cap
 
 ### Q3. Kaise pata karein ki mera meter overload chal raha hai?
 Apne digital electricity meter par push button dabakar "MD" (Maximum Demand) screen check karein. Agar wahan aapke sanction kW se bada number dikh raha hai, toh meter overload ho chuka hai.
+### Q4. 1 kW aur 2 kW meter load capacity me kya-kya chal sakta hai?
+1 kW (1000W) meter par lights, 2–3 pankhe, TV aur ek normal fridge aaram se chal sakte hain, lekin AC ya geyser nahi. 2 kW (2000W) meter par aap ek 1 Ton Inverter AC ya geyser ke saath fridge, fans aur lights chala sakte hain, bas do heavy appliances ek saath chalane se bachein.
 
+### Q5. 2BHK ghar ke liye kitne kW ka bijli meter lena chahiye?
+Ek standard 2BHK ghar jisme 1 AC, 1 geyser, fridge, washing machine aur lights/fans hon, uske liye **3 kW se 4 kW** ka sanctioned load lena sabse safe aur penalty-free rehta hai.
+
+### Q6. Sanctioned load badhwane ka online process kya hai?
+Aap apne state DISCOM ke official portal ya mobile app (jaise UPPCL, Tata Power, BSES, MSEDCL) par jakar "Load Enhancement" request daal sakte hain. Iske liye purana bill number aur nominal processing fee lagti hai.
+
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "1 Ton AC ke liye kitna meter load hona chahiye?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1 Ton Inverter AC lagbhag 1000W se 1200W khinchta hai. Iske liye ghar me kam se kam 2kW ka sanctioned load connection hona zaroori hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kya load badhne se bijli ka bill zyada aata hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Haan. Zyadatar states me sanctioned load ke hisaab se fixed charges (monthly capacity charges) per kW badh jate hain, aur overload hone par penalty alag se judti hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kaise pata karein ki mera meter overload chal raha hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apne digital electricity meter par push button dabakar MD (Maximum Demand) screen check karein. Agar wahan aapke sanction kW se bada number dikh raha hai, toh meter overload ho chuka hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "1 kW aur 2 kW meter load capacity me kya-kya chal sakta hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1 kW (1000W) meter par lights, 2–3 pankhe, TV aur ek normal fridge aaram se chal sakte hain, lekin AC ya geyser nahi. 2 kW (2000W) meter par aap ek 1 Ton Inverter AC ya geyser ke saath fridge, fans aur lights chala sakte hain, bas do heavy appliances ek saath chalane se bachein."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2BHK ghar ke liye kitne kW ka bijli meter lena chahiye?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ek standard 2BHK ghar jisme 1 AC, 1 geyser, fridge, washing machine aur lights/fans hon, uske liye 3 kW se 4 kW ka sanctioned load lena sabse safe aur penalty-free rehta hai."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sanctioned load badhwane ka online process kya hai?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aap apne state DISCOM ke official portal ya mobile app par jakar Load Enhancement request daal sakte hain. Iske liye purana bill number aur nominal processing fee lagti hai."
+      }
+    }
+  ]
+}
+</script>
 ---
 
 > **Disclaimer (Suraksha Soochna):** Ye guide aapki technical jankari aur load awareness ke liye design ki gayi hai. Ghar ke main distribution board, meter cut-out ya live wires par kaam hamesha kisi certified aur experienced electrician se hi karwayein. Bina proper insulation tools aur safety precautions ke phase wires par kaam karna jaanleva ho sakta hai.
