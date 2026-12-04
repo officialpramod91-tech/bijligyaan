@@ -123,6 +123,8 @@ Mere search me PM Surya Ghar Muft Bijli Yojana ke baare me ye baatein kai source
 
 Price aur subsidy ka pura hisaab 3 kW ke liye: [3 KW Solar System Price in India with Subsidy](/articles/3kw-solar-system-price-india-subsidy/).
 
+1 kW Off-Grid aur On-Grid system par ek saath kitne fan, fridge, TV aur cooler chal sakte hain, iska complete appliance wattage chart [1 kW Solar Load Chart & Subsidy Guide](/articles/1kw-solar-se-kya-kya-chalega/) mein dekhein.
+
 ---
 
 ## <a id="net-metering"></a>Net Metering Aur DISCOM Process
@@ -354,6 +356,7 @@ Agar aapke ghar me **power cut kam** aata hai, to **on-grid** sabse samajhdari k
 - 🧯 [RCCB Kya Hai Aur Ghar Me Kyun Zaruri Hai](/articles/ghar-mein-rccb-lagana-kyun-zaruri-hai/)
 - ⚡ [Ghar Ki Electrical Safety: Shock Aur Aag Se Bachav](/articles/electric-shock-and-fire-safety-guide/)
 - ❄️ [5 Star vs 3 Star vs Inverter AC: Bijli Bill Comparison](/articles/5-star-vs-3-star-vs-inverter-ac-bijli-bill-comparison/)
+- [1 kW Solar Se Kya-Kya Chalega? Load Chart, Units & Subsidy](/articles/1kw-solar-se-kya-kya-chalega/)
 
 ---
 

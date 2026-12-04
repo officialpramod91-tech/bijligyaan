@@ -83,6 +83,8 @@ Ye **state par depend karta hai.** Zyada tar states me financial year ke aakhir 
 
 Solar se kitna bill bachega ye apne units par depend karta hai. Aapka kharcha aur subsidy ka hisaab 3 kW ke liye: [3 kW ka kharcha aur subsidy ka hisaab](/articles/3kw-solar-system-price-india-subsidy/).
 
+Chhote residential connection par export-import adjustment kaise kaam karta hai, yeh samajhne ke liye hamara [1 kW On-Grid Solar Generation & Bill Guide](/articles/1kw-solar-se-kya-kya-chalega/) dekhein.
+
 ---
 
 ## <a id="types"></a>Net Metering, Net Billing Aur Gross Metering Me Fark
@@ -266,12 +268,13 @@ Net metering on-grid solar ka asli fayda deti hai, par jeet usi ki hai jo state 
   <ul style="margin: 0; padding-left: 1.2rem; color: #475569;">
     <li>System types me antar: <a href="/articles/on-grid-vs-off-grid-vs-hybrid-solar-system/" style="color: #2563eb; text-decoration: underline;">On-grid, off-grid ya hybrid: aapke liye kaunsa sahi</a></li>
     <li>Budget aur subsidy calculation: <a href="/articles/3kw-solar-system-price-india-subsidy/" style="color: #2563eb; text-decoration: underline;">3 kW solar lagwane ka asli kharcha aur subsidy</a></li>
+    <li>1 kW load aur units hisaab: <a href="/articles/1kw-solar-se-kya-kya-chalega/" style="color: #2563eb; text-decoration: underline;">1 kW solar se kya-kya chalega aur kitni subsidy milegi</a></li>
     <li>Inverter ka sahi chunav: <a href="/articles/solar-inverter-vs-normal-inverter/" style="color: #2563eb; text-decoration: underline;">Hybrid inverter kab lena chahiye</a></li>
     <li>Ghar ka load calculate karein: <a href="/articles/home-electrical-load-calculation/" style="color: #2563eb; text-decoration: underline;">Ghar ka asli load aur sanctioned load kaise samjhein</a></li>
     <li>Solar safety setup: <a href="/articles/earthing-kya-hai/" style="color: #2563eb; text-decoration: underline;">Solar aur ghar ke liye earthing ke niyam</a></li>
     <li>Leakage aur shock protection: <a href="/articles/ghar-mein-rccb-lagana-kyun-zaruri-hai/" style="color: #2563eb; text-decoration: underline;">RCCB kab trip hoti hai aur kyun zaruri hai</a></li>
     <li>ACDB breaker selection: <a href="/articles/mcb-types-selection-guide/" style="color: #2563eb; text-decoration: underline;">AC side ke liye sahi MCB rating</a></li>
-    <li>Appliance safety aur leakage testing: <a href="/articles/fridge-me-current-kyun-aata-hai/" style="color: #2563eb; text-decoration: underline;">Fridge me current aane ke kaaran aur upay</a></li>
+    
   </ul>
 </div>
 

@@ -163,6 +163,8 @@ Modern smart switches aur DB me lagne wale Surge Protective Devices (SPD) tabhi 
 Agar aapke ghar par solar panel laga hai ya lagwane ka soch rahe hain, toh solar setup ke liye 3 alag dedicated earthing pit zaroori hote hain (Inverter ke liye, Structure ke liye, aur Lightning Arrester ke liye):
 * Poori costing samajhne ke liye padhein — **[3 KW Solar System Price in India with Subsidy 2026](/articles/3kw-solar-system-price-india-subsidy/)**
 
+Rooftop solar system lagwate waqt panel structure earthing, DCDB/ACDB protection aur load planning samajhne ke liye hamari [1 kW Solar Installation & Safety Guide](/articles/1kw-solar-se-kya-kya-chalega/) zaroor padhein.
+
 ---
 
 ## Ghar Ki Earthing Check Kaise Karein?

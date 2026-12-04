@@ -58,6 +58,8 @@ Agar aap 3kW solar system lagwane ka plan kar rahe hain, toh iska cost kuch is t
 
 *Ye price location, brand aur installation complexity par depend karta hai.*
 
+Agar aapka monthly bijli kharch 100–150 units tak hai aur budget kam hai, toh 3 kW lagwane se pehle yeh zaroor check karein ki [1 kW solar se kya-kya chalega aur subsidy ke baad kitna kharch aayega](/articles/1kw-solar-se-kya-kya-chalega/).
+
 ---
 
 ## State-Wise Extra Subsidy — Kya Aapke State Mein Zyada Milegi?
@@ -173,6 +175,7 @@ Delhi mein milti hai (₹30,000 extra). Haryana mein nahi milti. Baaki states ke
 - [5 Star AC vs 3 Star AC vs Inverter AC: Bijli Bill Comparison](/articles/5-star-vs-3-star-vs-inverter-ac-bijli-bill-comparison)
 - [Stabilizer Kya Hota Hai? AC Aur Fridge Ke Liye Kyun Zaroori Hai?](/articles/stabilizer-kya-hota-hai-ac-fridge-tv-guide/)
 - [Winter Me Bijli Bill Kaise Kam Kare? 7 Smart Tips](/articles/winter-me-bijli-bill-kaise-kam-kare/)
+- [1 kW Solar Se Kya-Kya Chalega? Load Chart, Units & Subsidy](/articles/1kw-solar-se-kya-kya-chalega/)
 
 ---
 

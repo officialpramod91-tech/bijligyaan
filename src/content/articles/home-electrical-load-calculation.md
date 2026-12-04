@@ -142,6 +142,8 @@ Naya meter apply karte waqt ya load badhwate waqt samjhein ki har sanctioned loa
 
 > - 👉 [5 Star AC vs 3 Star AC vs Inverter AC: Bijli Bill Comparison →](/articles/5-star-vs-3-star-vs-inverter-ac-bijli-bill-comparison/)
 
+> **Solar Planning Tip:** Agar aap apne ghar ke 1 kW connected load ko rooftop solar par shift karna chahte hain, toh padhein: [1 kW Solar Se Kya-Kya Chalega? Load Chart, Units & Subsidy](/articles/1kw-solar-se-kya-kya-chalega/).
+
 ---
 
 ## Sanctioned Load Badhayein Ya Solar Lagayein? (Smart Solution)

@@ -113,6 +113,8 @@ Phir bhi, smart meter lagne ke baad bill badha hua lagne ke peeche ye **5 asli k
 ### 1. Time-of-Day (ToD) Tariff Kya Hai?
 **Electricity (Rights of Consumers) Amendment Rules, 2023** ke tahat smart meter consumers ke liye **ToD (Time-of-Day) tariff** ka pravdhan laya gaya hai—jisme din ke **solar hours** (aam taur par subah se sham ke 8 ghante) ke dauran bijli dar sasti (rules me kam se kam 20% tak kam; PIB ke anusaar 10%–20% kam) aur **peak hours** (sham/raat ke vyast ghanton) me 10%–20% tak zyada rakhne ka framework hai। States me iska implementation phased tarike se chal raha hai aur deadlines ko lekar 2026 ke draft amendments bhi charcha me hain—apne state tariff order me check karein ki aapki category par ToD lagu hai ya nahi।
 
+Agar aap chhote rooftop solar plant ke saath smart meter net-metering ka hisaab samajhna chahte hain, toh dekhein: [1 kW Solar System Daily Units & Net Metering Guide](/articles/1kw-solar-se-kya-kya-chalega/).
+
 ### 2. Maximum Demand (MD) Penalty Ka Niyam
 Consumer Rules amendment ke anusaar smart meter lagne se pehle ke period ki recorded Maximum Demand (MD) ke aadhar par pichhli tareekh se penalty na lagane ka suraksha pravdhan diya gaya hai। Aage ke liye apne ghar ka load sahi calculate karke sanctioned load update rakhein: **[sanctioned load aur connected load ka hisaab](/articles/home-electrical-load-calculation/)**।
 
