@@ -116,6 +116,8 @@ Neeche diye gaye wattage approximate examples hain; actual power consumption app
 | **Electric Geyser** | 1500–2000W | 1 kW Off-Grid inverter se nahi chalega |
 | **Induction Cooktop** | 1200–2000W | 1 kW Off-Grid inverter ke liye unsuitable |
 
+> ⚠️ **Solar Lagwane Se Pehle Padhein:** Chhat par tanki ki chhaya, galat wire ya Non-DCR panel aapki subsidy atka sakte hain. Poori list dekhein: [Solar Panel Lagwane Se Pehle 10 Galtiyan →](/articles/solar-panel-lagwane-se-pehle-galtiyan/)
+
 ### 1 kW Off-Grid Solar Par Ek Saath Kitna Load Chala Sakte Hain?
 ![1 kW solar panel 510W safe appliance load breakdown chart](/images/1kw-solar-510w-load-chart.webp)
 

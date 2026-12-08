@@ -144,6 +144,7 @@ Mahine ke end me Discom export units ko import units se ghata deta hai aur bachi
 - Har 15 din mein panel cleaning karein
 - 6 mahine ka bill analysis karein taaki pattern samajh aaye
 - DB box me safety switchgear aur proper earthing zaroor maintain karein → [Ghar Mein RCCB Lagana Kyun Zaruri Hai?](/articles/ghar-mein-rccb-lagana-kyun-zaruri-hai/)
+> 💡 **Solar Installation Checklist:** Quotation final karne se pehle DCR/ALMM rules, shadow zone aur CEA safety niyam zaroor padhein: [Solar Panel Lagwane Se Pehle 10 Galtiyan: Rooftop Solar Guide →](/articles/solar-panel-lagwane-se-pehle-galtiyan/)
 
 ---
 

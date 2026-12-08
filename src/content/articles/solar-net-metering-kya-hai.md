@@ -217,6 +217,8 @@ Kai log dusre rajya ke solar rules ya banking process dekh kar umeed laga lete h
 ### Bijli bill ka sanctioned load dekhe bina solar order karna
 Site par hum aksar dekhte hain ki ghar ka sanctioned load 2 kW hota hai aur log 5 kW plant plan kar lete hain. Jab tak portal par pehle load enhancement pass nahi hota, tab tak DISCOM net meter nahi lagati aur poora process ruk jata hai.
 
+> 📌 **Net Metering Tip:** Sanctioned load mismatch aur DISCOM approval atakne se bachne ke liye yeh guide dekhein: [Solar Panel Lagwane Se Pehle 10 Galtiyan: Rooftop Solar Guide →](/articles/solar-panel-lagwane-se-pehle-galtiyan/)
+
 ### Meter lagte hi pehle din ki display photo na rakhna
 Jab bhi naya bi-directional meter lage, pehle din ki Import aur Export reading ki saaf photo zaroor kheench kar rakhein. Agar shuruati mahino me software me export record na ho, toh yahi photo sub-division me aapka sabse bada saboot banti hai.
 

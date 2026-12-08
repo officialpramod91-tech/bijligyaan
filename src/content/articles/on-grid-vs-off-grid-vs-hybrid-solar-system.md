@@ -343,6 +343,8 @@ Solar Sathi AI BijliGyaan ka free estimate tool hai. Ye bill range, jagah, syste
 
 Agar aapke ghar me **power cut kam** aata hai, to **on-grid** sabse samajhdari ka sauda hai: kam lagat, subsidy aur jaldi payback. Agar **roz lamba power cut** aata hai aur backup zaroori hai, to **hybrid** sochein. **Off-grid** sirf wahan jahan grid nahi hai. Aur kisi bhi system me **earthing, SPD aur RCCB** ko “extra” na samjhein, ye wahi cheezein hain jo aapke solar aur ghar dono ko bachati hain.
 
+> 🔍 **Buyer's Checklist:** System type chunne ke baad vendor ko advance dene se pehle yeh 12-point checklist zaroor check karein: [Solar Panel Lagwane Se Pehle 10 Galtiyan →](/articles/solar-panel-lagwane-se-pehle-galtiyan/)
+
 > ### ⚡ Apna Size Aur Subsidy Estimate Nikalein
 > **[Solar Sathi AI (Free) →](https://solar.bijligyaan.in/)** Bill range, jagah, system type aur PIN daalkar apna estimate dekhein. *Ye estimate hai, final quotation nahi.*
 
